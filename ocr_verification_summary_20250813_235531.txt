@@ -1,0 +1,15 @@
+OCR VERIFICATION SUMMARY REPORT
+============================================================
+
+Generated: 20250813_235531
+
+Total Candidates Processed: 4
+Total OCR Errors Found: 16
+Average Errors per Candidate: 4.0
+
+Top Error Types:
+  - Digit_Confusion_2_7: 4
+  - ID_Error: 2
+  - Digit_Confusion_2_3: 2
+  - Other_Error: 2
+  - Decimal_Error: 1
